@@ -63,5 +63,3 @@ Then run the daily section (cleaning, validation, forecast), followed by the hou
 
 - No weather or holiday inputs.
 - The daily model has no yearly seasonal term.
-- Ljung-Box tests showed leftover residual autocorrelation (checked before the final data fix).
-- Daily and hourly models are fitted separately, so their totals do not match.
